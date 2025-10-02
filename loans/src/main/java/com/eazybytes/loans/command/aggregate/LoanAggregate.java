@@ -14,8 +14,9 @@ import org.axonframework.modelling.command.AggregateLifecycle;
 import org.axonframework.spring.stereotype.Aggregate;
 import org.springframework.beans.BeanUtils;
 
-@Aggregate
+
 @Slf4j
+@Aggregate(snapshotTriggerDefinition = "loanSnapshotTrigger")
 public class LoanAggregate {
 
     @AggregateIdentifier
